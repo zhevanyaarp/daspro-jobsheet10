@@ -23,6 +23,16 @@ public class Survei26 {
             }
         }
 
+        System.out.println("--- RATA-RATA SETIAP RESPONDEN ---");
+        for (int i = 0; i < survei.length; i++) {
+            double totalPerResponden = 0;
+            for (int j = 0; j < survei[i].length; j++) {
+                totalPerResponden += survei[i][j];
+            }
+            double rataResponden = totalPerResponden / survei[i].length;
+            System.out.println("Responden ke-" + (i + 1) + ": " + rataResponden);
+        }
+
         sc.close();
     }
 }
