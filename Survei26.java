@@ -33,6 +33,16 @@ public class Survei26 {
             System.out.println("Responden ke-" + (i + 1) + ": " + rataResponden);
         }
 
+        System.out.println("--- RATA-RATA SETIAP PERTANYAAN ---");
+        for (int j = 0; j < survei[0].length; j++) {
+            double totalPerPertanyaan = 0;
+            for (int i = 0; i < survei.length; i++) {
+                totalPerPertanyaan += survei[i][j];
+            }
+            double rataPertanyaan = totalPerPertanyaan / survei.length;
+            System.out.println("Pertanyaan ke-" + (j + 1) + ": " + rataPertanyaan);
+        }
+
         sc.close();
     }
 }
